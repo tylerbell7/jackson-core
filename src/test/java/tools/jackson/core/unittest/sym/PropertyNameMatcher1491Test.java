@@ -33,12 +33,11 @@ public class PropertyNameMatcher1491Test
     private final static Named NAMED_1 = Named.fromString(KEY_1);
     private final static Named NAMED_2 = Named.fromString(KEY_2);
 
-    private final static String DOC_1491 = """
-{
-"%s": "v3",
-"%s": "v4"
-}
-""".formatted(KEY_1, KEY_2);
+    private final static String DOC_1491 = "{\n" +
+            "\"%s\": \"v3\",\n" +
+            "\"%s\": \"v4\"\n" +
+            "}");
+    private static final String JSON_DOC = String.format(JSON_TEMPLATE, KEY_1, KEY_2);
 
     @Test
     void test1491ViaRegularParserBytes() throws Exception {

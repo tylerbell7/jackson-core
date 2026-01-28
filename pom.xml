@@ -44,6 +44,7 @@
   </scm>
 
   <properties>
+        <maven.compiler.release>17</maven.compiler.release>
     <!-- [databind#4820]: Java 17 baseline -->
     <javac.src.version>17</javac.src.version>
     <javac.target.version>17</javac.target.version>
